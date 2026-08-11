@@ -1,0 +1,127 @@
+@import '../../styles/contants.scss';
+
+.wrapper {
+    background: var(--bg-alt);
+    overflow: hidden;
+
+    .container {
+        flex-direction: column;
+
+        .heading {
+            text-align: center;
+            margin-bottom: 3rem;
+
+            p {
+                margin-top: 10px;
+                color: var(--text-secondary);
+            }
+        }
+
+        .list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+
+            .item {
+                background: var(--card-bg);
+                border: 1px solid var(--border);
+                border-radius: 1rem;
+                padding: 1.5rem 2rem;
+                box-shadow: 0 10px 30px var(--shadow);
+
+                .top {
+                    display: flex;
+                    justify-content: space-between;
+                    flex-wrap: wrap;
+                    gap: 0.5rem;
+
+                    .role {
+                        font-weight: 700;
+                        font-size: 1.1rem;
+                        color: var(--text-primary);
+                    }
+
+                    .place {
+                        color: $primary;
+                        font-weight: 600;
+                    }
+                }
+
+                .tenure {
+                    display: block;
+                    margin-top: 0.25rem;
+                    font-size: 0.85rem;
+                    color: var(--text-muted);
+                }
+
+                p {
+                    margin-top: 0.75rem;
+                }
+
+                .projects {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 1.25rem;
+                    margin-top: 1.25rem;
+                }
+
+                .project {
+                    padding-top: 1.25rem;
+                    border-top: 1px solid var(--border);
+
+                    &:first-child {
+                        padding-top: 0;
+                        border-top: none;
+                    }
+                }
+
+                .projectHeader {
+                    display: flex;
+                    justify-content: space-between;
+                    flex-wrap: wrap;
+                    gap: 0.4rem;
+                    margin-bottom: 0.6rem;
+                }
+
+                .projectName {
+                    font-weight: 700;
+                    font-size: 0.95rem;
+                    color: var(--text-primary);
+                }
+
+                .projectRole {
+                    font-size: 0.8rem;
+                    font-weight: 600;
+                    color: var(--text-muted);
+                }
+
+                .responsibilities {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 0.4rem;
+                    padding-left: 1.1rem;
+                    color: var(--text-secondary);
+                    font-size: 0.9rem;
+                    line-height: 1.5;
+                }
+
+                .techList {
+                    display: flex;
+                    flex-wrap: wrap;
+                    gap: 0.5rem;
+                    margin-top: 0.75rem;
+                }
+
+                .techPill {
+                    padding: 0.25rem 0.75rem;
+                    border-radius: 3rem;
+                    background: var(--bg-alt);
+                    border: 1px solid var(--border);
+                    font-size: 0.75rem;
+                    font-weight: 600;
+                    color: $primary;
+                }
+            }
+        }
+    }
+}

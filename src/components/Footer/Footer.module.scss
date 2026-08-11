@@ -1,0 +1,123 @@
+@import '../../styles/contants.scss';
+
+.wrapper {
+    background: $black;
+    overflow: hidden;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 2rem;
+    flex-wrap: wrap;
+
+    @media (max-width: $md) {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .left {
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+
+        > span {
+            font-size: 2rem;
+            font-weight: 700;
+            line-height: 1.25;
+            color: $white;
+
+            @media (max-width: $sm) {
+                font-size: 1.5rem;
+            }
+        }
+
+        .emailBtn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            width: fit-content;
+            padding: 0.75rem 1.5rem;
+            border-radius: 3rem;
+            background: $primary;
+            color: $black;
+            font-weight: 600;
+            text-decoration: none;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+            &:hover {
+                transform: translateY(-3px);
+                box-shadow: 0 10px 25px rgba(0, 193, 161, 0.35);
+            }
+        }
+    }
+
+    .right {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 1.5rem;
+
+        @media (max-width: $md) {
+            align-items: flex-start;
+        }
+
+        .info {
+            text-align: right;
+
+            @media (max-width: $md) {
+                text-align: left;
+            }
+
+            span {
+                font-size: 0.9rem;
+                color: #9ca3af;
+            }
+
+            .location {
+                margin-top: 0.25rem;
+                font-weight: 700;
+                color: $white;
+            }
+        }
+
+        .socials {
+            display: flex;
+            gap: 0.75rem;
+
+            .socialIcon {
+                width: 2.5rem;
+                height: 2.5rem;
+                border-radius: 50%;
+                border: 1px solid rgba(255, 255, 255, 0.15);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: $white;
+                transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+
+                &:hover {
+                    background: $primary;
+                    border-color: $primary;
+                    color: $black;
+                    transform: translateY(-3px);
+                }
+            }
+        }
+    }
+}
+
+.bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 1.5rem;
+    font-size: 0.85rem;
+    color: #9ca3af;
+    text-align: center;
+}

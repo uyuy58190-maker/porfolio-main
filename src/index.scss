@@ -1,0 +1,100 @@
+@import "./styles/contants.scss";
+
+:root {
+  --bg: #ffffff;
+  --bg-alt: #fafafa;
+  --card-bg: #ffffff;
+  --text-primary: #{$black};
+  --text-secondary: #6b7280;
+  --text-muted: #9ca3af;
+  --border: #e5e7eb;
+  --header-bg: rgba(255, 255, 255, 0.75);
+  --hero-gradient-start: #f2fbfa;
+  --hero-gradient-end: #ffffff;
+  --shadow: rgba(0, 0, 0, 0.08);
+}
+
+:root[data-theme="dark"] {
+  --bg: #0b0d10;
+  --bg-alt: #14171b;
+  --card-bg: #16191d;
+  --text-primary: #f3f4f6;
+  --text-secondary: #a1a8b3;
+  --text-muted: #6b7280;
+  --border: rgba(255, 255, 255, 0.14);
+  --header-bg: rgba(11, 13, 16, 0.7);
+  --hero-gradient-start: #0e1613;
+  --hero-gradient-end: #0b0d10;
+  --shadow: rgba(0, 0, 0, 0.4);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Eudoxus Sans", sans-serif;
+  color: var(--text-primary);
+  background: var(--bg);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.paddings {
+  padding: 8rem 6rem;
+
+  @media (max-width: $md) {
+    padding: 4rem 2rem;
+  }
+}
+
+.yPaddings {
+  padding-top: 8rem;
+  padding-bottom: 8rem;
+
+  @media (max-width: $md) {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+}
+
+.innerWidth {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.flexCenter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.anchor {
+  display: block;
+  position: relative;
+  top: -5rem;
+  visibility: hidden;
+}
+
+.primaryText {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--text-primary);
+
+  @media (max-width: $sm) {
+    font-size: 1.75rem;
+  }
+}
+
+.secondaryText {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
