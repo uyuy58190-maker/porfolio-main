@@ -1,6 +1,16 @@
 import React, { useEffect, useState } from "react";
 import css from "./Header.module.scss";
-import { FaSun, FaMoon, FaUser, FaBriefcase, FaEnvelope, FaLaptopCode } from "react-icons/fa";
+import { motion, AnimatePresence } from "framer-motion";
+import {
+  FaSun,
+  FaMoon,
+  FaUser,
+  FaBriefcase,
+  FaEnvelope,
+  FaLaptopCode,
+  FaBars,
+  FaTimes,
+} from "react-icons/fa";
 
 const navLinks = [
   { label: "About", href: "#about", icon: FaUser },
@@ -12,6 +22,7 @@ const navLinks = [
 const Header = () => {
   const [theme, setTheme] = useState("light");
   const [scrolled, setScrolled] = useState(false);
+  const [mobileOpen, setMobileOpen] = useState(false);
 
   useEffect(() => {
     const stored = localStorage.getItem("theme");
@@ -41,6 +52,15 @@ const Header = () => {
         <a href="#hero-top" className={css.logo}>
           Tu<span>.</span>
         </a>
+
+        <button
+          type="button"
+          className={css.menuToggle}
+          onClick={() => setMobileOpen((prev) => !prev)}
+          aria-label="Toggle menu"
+        >
+          {mobileOpen ? <FaTimes size={18} /> : <FaBars size={18} />}
+        </button>
 
         <nav className={css.nav}>
           {navLinks.map((item) => {
@@ -74,6 +94,42 @@ const Header = () => {
           </a>
         </div>
       </div>
+
+      <AnimatePresence>
+        {mobileOpen && (
+          <motion.div
+            className={css.mobileMenu}
+            initial={{ height: 0, opacity: 0 }}
+            animate={{ height: "auto", opacity: 1 }}
+            exit={{ height: 0, opacity: 0 }}
+            transition={{ duration: 0.25, ease: "easeInOut" }}
+          >
+            {navLinks.map((item) => {
+              const Icon = item.icon;
+              return (
+                <a
+                  key={item.label}
+                  href={item.href}
+                  className={css.mobileLink}
+                  onClick={() => setMobileOpen(false)}
+                >
+                  <Icon size={14} />
+                  {item.label}
+                </a>
+              );
+            })}
+            <a
+              className={css.mobileCvBtn}
+              href="https://www.topcv.vn/xem-cv/ClsDVQMAAgAHCQFXBVwLUw0NAwFdBwJSUgpRUQ7f08"
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setMobileOpen(false)}
+            >
+              Resume
+            </a>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </header>
   );
 };

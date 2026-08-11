@@ -37,6 +37,28 @@
     span {
         color: $primary;
     }
+
+    @media (max-width: $sm) {
+        display: none;
+    }
+}
+
+.menuToggle {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 2.4rem;
+    height: 2.4rem;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    background: var(--card-bg);
+    color: var(--text-primary);
+    cursor: pointer;
+    padding: 0;
+
+    @media (max-width: $sm) {
+        display: flex;
+    }
 }
 
 .nav {
@@ -145,4 +167,55 @@
     @media (max-width: $sm) {
         display: none;
     }
+}
+
+.mobileMenu {
+    display: none;
+    flex-direction: column;
+    gap: 0.15rem;
+    padding: 0 2rem 1.25rem;
+    overflow: hidden;
+    background: var(--header-bg);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border);
+
+    @media (max-width: $sm) {
+        display: flex;
+    }
+}
+
+.mobileLink {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.85rem 0;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    text-decoration: none;
+    border-bottom: 1px solid var(--border);
+
+    svg {
+        color: $primary;
+    }
+
+    &:last-of-type {
+        border-bottom: none;
+    }
+}
+
+:global(html[data-theme="dark"]) .mobileLink {
+    color: $white;
+}
+
+.mobileCvBtn {
+    margin-top: 0.75rem;
+    text-align: center;
+    padding: 0.7rem 1.3rem;
+    border-radius: 3rem;
+    background: $primary;
+    color: $white;
+    font-weight: 600;
+    text-decoration: none;
 }
