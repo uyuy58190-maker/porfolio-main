@@ -2,8 +2,6 @@ import React, { useEffect, useState } from "react";
 import css from "./Header.module.scss";
 import { motion, AnimatePresence } from "framer-motion";
 import {
-  FaSun,
-  FaMoon,
   FaUser,
   FaBriefcase,
   FaEnvelope,
@@ -20,17 +18,8 @@ const navLinks = [
 ];
 
 const Header = () => {
-  const [theme, setTheme] = useState("light");
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-
-  useEffect(() => {
-    const stored = localStorage.getItem("theme");
-    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-    const initial = stored || (prefersDark ? "dark" : "light");
-    setTheme(initial);
-    document.documentElement.setAttribute("data-theme", initial);
-  }, []);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 10);
@@ -38,13 +27,6 @@ const Header = () => {
     window.addEventListener("scroll", onScroll);
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
-
-  const toggleTheme = () => {
-    const next = theme === "light" ? "dark" : "light";
-    setTheme(next);
-    document.documentElement.setAttribute("data-theme", next);
-    localStorage.setItem("theme", next);
-  };
 
   return (
     <header className={`${css.header} ${scrolled ? css.scrolled : ""}`}>
@@ -75,15 +57,6 @@ const Header = () => {
         </nav>
 
         <div className={css.actions}>
-          <button
-            type="button"
-            className={css.themeToggle}
-            onClick={toggleTheme}
-            aria-label="Toggle theme"
-          >
-            {theme === "light" ? <FaMoon size={14} /> : <FaSun size={14} />}
-          </button>
-
           <a
             className={css.cvBtn}
             href="https://www.topcv.vn/xem-cv/ClsDVQMAAgAHCQFXBVwLUw0NAwFdBwJSUgpRUQ7f08"

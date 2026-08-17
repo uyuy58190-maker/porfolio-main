@@ -3,7 +3,6 @@
 .wrapper {
     position: relative;
     overflow: hidden;
-    background: linear-gradient(180deg, var(--hero-gradient-start) 0%, var(--hero-gradient-end) 100%);
     padding: 5rem 6rem 7rem;
 
     @media (max-width: $md) {

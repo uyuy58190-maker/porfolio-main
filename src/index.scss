@@ -1,20 +1,6 @@
 @import "./styles/contants.scss";
 
 :root {
-  --bg: #ffffff;
-  --bg-alt: #fafafa;
-  --card-bg: #ffffff;
-  --text-primary: #{$black};
-  --text-secondary: #6b7280;
-  --text-muted: #9ca3af;
-  --border: #e5e7eb;
-  --header-bg: rgba(255, 255, 255, 0.75);
-  --hero-gradient-start: #f2fbfa;
-  --hero-gradient-end: #ffffff;
-  --shadow: rgba(0, 0, 0, 0.08);
-}
-
-:root[data-theme="dark"] {
   --bg: #0b0d10;
   --bg-alt: #14171b;
   --card-bg: #16191d;
@@ -42,11 +28,10 @@ body {
   font-family: "Eudoxus Sans", sans-serif;
   color: var(--text-primary);
   background: var(--bg);
-  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .paddings {
-  padding: 8rem 6rem;
+  padding: 4rem 6rem;
 
   @media (max-width: $md) {
     padding: 4rem 2rem;

@@ -78,7 +78,7 @@
     gap: 0.45rem;
     font-size: 0.9rem;
     font-weight: 600;
-    color: var(--text-secondary);
+    color: $white;
     text-decoration: none;
     padding-bottom: 0.3rem;
     transition: color 0.2s ease;
@@ -117,35 +117,10 @@
     }
 }
 
-:global(html[data-theme="dark"]) .navLink {
-    color: $white;
-}
-
 .actions {
     display: flex;
     align-items: center;
     gap: 1rem;
-}
-
-.themeToggle {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 2.4rem;
-    height: 2.4rem;
-    border-radius: 50%;
-    border: 1px solid var(--border);
-    background: var(--card-bg);
-    color: var(--text-primary);
-    cursor: pointer;
-    padding: 0;
-    transition: transform 0.3s ease, border-color 0.25s ease, color 0.25s ease;
-
-    &:hover {
-        transform: rotate(20deg);
-        border-color: $primary;
-        color: $primary;
-    }
 }
 
 .cvBtn {
@@ -192,7 +167,7 @@
     padding: 0.85rem 0;
     font-size: 0.95rem;
     font-weight: 600;
-    color: var(--text-secondary);
+    color: $white;
     text-decoration: none;
     border-bottom: 1px solid var(--border);
 
@@ -203,10 +178,6 @@
     &:last-of-type {
         border-bottom: none;
     }
-}
-
-:global(html[data-theme="dark"]) .mobileLink {
-    color: $white;
 }
 
 .mobileCvBtn {
