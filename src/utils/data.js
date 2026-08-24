@@ -154,12 +154,12 @@ export const comments = [
     link: "https://github.com/phantu820/Weather-App",
   },
   {
-    name: "Learn Everything",
-    post: "Vanilla JS/SQL",
+    name: "Pan Social",
+    post: "Reactjs/Nodejs",
     comment:
-      "A Vietnamese-language coding practice site with 76 in-browser JavaScript exercises and 81 SQL exercises (running SQLite via sql.js), plus a lesson dashboard for tracking progress.",
-    img: "./jssql.svg",
-    link: "https://github.com/aloconcoc/learn-everything",
+      "A modern social networking web application with user profiles, posts, likes, replies, authentication, and real-time chat between friends.",
+    img: "./p3.png",
+    link: "https://github.com/phantu820/pan-social",
   },
 ];
 

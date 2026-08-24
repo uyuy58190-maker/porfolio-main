@@ -27,7 +27,7 @@ const Portfolio = () => {
         <div className={`flexCenter ${css.showCase}`}>
           <a href="https://github.com/aloconcoc/tretre" target="_blank" rel="noopener noreferrer"><motion.img variants={fadeIn("up", "tween", .5, .6)} src="./tretre.png" alt="tretre project" className={`${css.images}`} /></a>
           <a href="https://github.com/aloconcoc/minimal" target="_blank" rel="noopener noreferrer"><motion.img variants={fadeIn("up", "tween", .7, .6)} src="./minimal.png" alt="project" className={`${css.images}`} /></a>
-          <a href="https://github.com/phantu820/pan-social" target="_blank" rel="noopener noreferrer"><motion.img variants={fadeIn("up", "tween", .9, .6)} src="./p3.png" alt="project" className={`${css.images}`} /></a>
+          <a href="https://github.com/aloconcoc/learn-everything" target="_blank" rel="noopener noreferrer"><motion.img variants={fadeIn("up", "tween", .9, .6)} src="./learn-everything.png" alt="learn everything project" className={`${css.images}`} /></a>
         </div>
       </div>
     </motion.section>
