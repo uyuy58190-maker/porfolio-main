@@ -150,7 +150,7 @@ export const comments = [
     post: "Reactjs/Nodejs",
     comment:
       "A modern social networking web application with user profiles, posts, likes, replies, authentication, and real-time chat between friends.",
-    img: "./p3.png",
+    img: "./mern.png",
     link: "https://github.com/phantu820/pan-social",
   },
 ];
