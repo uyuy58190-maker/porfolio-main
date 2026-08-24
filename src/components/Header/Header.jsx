@@ -59,7 +59,7 @@ const Header = () => {
         <div className={css.actions}>
           <a
             className={css.cvBtn}
-            href="https://www.topcv.vn/xem-cv/ClsDVQMAAgAHCQFXBVwLUw0NAwFdBwJSUgpRUQ7f08"
+            href="/cv.pdf"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -93,7 +93,7 @@ const Header = () => {
             })}
             <a
               className={css.mobileCvBtn}
-              href="https://www.topcv.vn/xem-cv/ClsDVQMAAgAHCQFXBVwLUw0NAwFdBwJSUgpRUQ7f08"
+              href="/cv.pdf"
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMobileOpen(false)}

@@ -26,7 +26,7 @@ const Hero = () => {
           <div className={css.actions}>
             <a
               className={css.primaryBtn}
-              href="https://www.topcv.vn/xem-cv/ClsDVQMAAgAHCQFXBVwLUw0NAwFdBwJSUgpRUQ7f08"
+              href="/cv.pdf"
               target="_blank"
               rel="noopener noreferrer"
             >
