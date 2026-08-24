@@ -149,7 +149,7 @@ export const comments = [
     name: "Weather app",
     post: "React native",
     comment:
-      "A React Native weather app delivering real-time forecasts and location-based weather updates with a smooth, native mobile experience.",
+      "A React Native weather app delivering real-time forecasts and location-based weather updates with a smooth, native mobile experience. Optimized for use on iOS.",
     img: "./rn.png",
     link: "https://github.com/phantu820/Weather-App",
   },
