@@ -64,7 +64,7 @@ const Hero = () => {
           <motion.div variants={fadeIn("up", "tween", 0.8, 0.8)} className={css.floatingCard}>
             <img src="./certificate.png" alt="" />
             <div>
-              <span>BACKEND/FRONTEND</span>
+              <span>FULLSTACK</span>
               <span>DEVELOPER</span>
             </div>
           </motion.div>
