@@ -146,14 +146,6 @@ export const comments = [
     link: "https://github.com/phantu820/note_pro",
   },
   {
-    name: "Weather app",
-    post: "React native",
-    comment:
-      "A React Native weather app delivering real-time forecasts and location-based weather updates with a smooth, native mobile experience. Optimized for use on iOS.",
-    img: "./rn.png",
-    link: "https://github.com/phantu820/Weather-App",
-  },
-  {
     name: "Pan Social",
     post: "Reactjs/Nodejs",
     comment:
